@@ -1,4 +1,5 @@
 import { PageMeta } from "@/components/site/PageMeta";
+import { ProductionStages } from "@/components/site/sections/InfoPages";
 import {
   Craft as CraftSection,
   Why,
@@ -21,6 +22,7 @@ export default function Craft() {
           </>
         }
       />
+      <ProductionStages />
       <HowItWorks />
     </>
   );

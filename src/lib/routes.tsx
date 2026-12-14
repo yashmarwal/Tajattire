@@ -30,6 +30,9 @@ function lazyRoute(factory: () => Promise<Mod>) {
 export const PAGES = {
   home: lazyRoute(() => import("@/pages/Home")),
   catalogue: lazyRoute(() => import("@/pages/Catalogue")),
+  wholesale: lazyRoute(() => import("@/pages/Wholesale")),
+  about: lazyRoute(() => import("@/pages/About")),
+  factoryVisit: lazyRoute(() => import("@/pages/FactoryVisit")),
   customOrders: lazyRoute(() => import("@/pages/CustomOrders")),
   craft: lazyRoute(() => import("@/pages/Craft")),
   reviews: lazyRoute(() => import("@/pages/Reviews")),
@@ -45,6 +48,9 @@ export function pageFor(pathname: string) {
   const p = pathname.replace(/\/+$/, "") || "/";
   if (p === "/") return PAGES.home;
   if (p === "/catalogue" || p.startsWith("/catalogue/")) return PAGES.catalogue;
+  if (p === "/wholesale") return PAGES.wholesale;
+  if (p === "/about") return PAGES.about;
+  if (p === "/factory-visit") return PAGES.factoryVisit;
   if (p === "/custom-orders") return PAGES.customOrders;
   if (p === "/craft") return PAGES.craft;
   if (p === "/reviews") return PAGES.reviews;

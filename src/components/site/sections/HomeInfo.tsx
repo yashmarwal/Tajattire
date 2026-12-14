@@ -142,7 +142,7 @@ export function AboutBrand() {
 }
 
 /* ─────────── Wholesale terms: the numbers a buyer asks for first ─────────── */
-export function WholesaleTerms() {
+export function WholesaleTerms({ page = false }: { page?: boolean }) {
   const rows: [string, string][] = [
     [
       "Minimum order",
@@ -158,13 +158,17 @@ export function WholesaleTerms() {
     ["Samples", "Available at a nominal charge, adjusted against your first bulk order"],
   ];
   return (
-    <section data-bg="light" className="relative bg-[#F1EEE6] py-24 md:py-32">
+    <section
+      data-bg="light"
+      className={`relative bg-[#F1EEE6] pb-24 md:pb-32 ${page ? "pt-36 md:pt-44" : "pt-24 md:pt-32"}`}
+    >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-12 grid lg:grid-cols-[1fr_1.4fr] gap-12 lg:gap-24">
         <div className="lg:sticky lg:top-28 self-start">
           <p className="text-[10px] uppercase tracking-[0.3em] text-[var(--emerald-deep)] mb-5">
             Wholesale terms
           </p>
           <SplitHeading
+            as={page ? "h1" : "h2"}
             text="Clear terms,"
             className="font-display text-[var(--emerald-deep)] font-light leading-[1.05] text-[clamp(2.1rem,5vw,4rem)]"
           />

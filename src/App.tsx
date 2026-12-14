@@ -44,6 +44,9 @@ export default function App() {
                   <Route path="/" element={<PAGES.home.Component />} />
                   <Route path="/catalogue" element={<PAGES.catalogue.Component />} />
                   <Route path="/catalogue/:category" element={<PAGES.catalogue.Component />} />
+                  <Route path="/wholesale" element={<PAGES.wholesale.Component />} />
+                  <Route path="/about" element={<PAGES.about.Component />} />
+                  <Route path="/factory-visit" element={<PAGES.factoryVisit.Component />} />
                   <Route path="/custom-orders" element={<PAGES.customOrders.Component />} />
                   <Route path="/craft" element={<PAGES.craft.Component />} />
                   <Route path="/reviews" element={<PAGES.reviews.Component />} />

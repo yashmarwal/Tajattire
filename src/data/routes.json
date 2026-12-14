@@ -52,6 +52,15 @@
     ]
   },
   {
+    "path": "/wholesale",
+    "name": "Wholesale",
+    "title": "Wholesale Terms & How to Order | TajAttire",
+    "description": "TajAttire wholesale terms: MOQ 100 pieces per style, prices from ₹180, 50% advance payment, dispatch in 7–15 days across India. How to place your first order.",
+    "source": [
+      "src/pages/Wholesale.tsx"
+    ]
+  },
+  {
     "path": "/custom-orders",
     "name": "Custom Orders",
     "title": "Custom & Private-Label Manufacturing | TajAttire",
@@ -67,6 +76,24 @@
     "description": "How TajAttire designs, makes and checks every wholesale order in its Jaipur production unit — from first look to first shipment.",
     "source": [
       "src/pages/Craft.tsx"
+    ]
+  },
+  {
+    "path": "/about",
+    "name": "About",
+    "title": "About TajAttire — Jaipur Garment Manufacturer since 2004",
+    "description": "TajAttire is a Jaipur manufacturer of kurtis, gowns and contemporary tops, supplying retailers across India since 2004. Business details, GSTIN and how we work.",
+    "source": [
+      "src/pages/About.tsx"
+    ]
+  },
+  {
+    "path": "/factory-visit",
+    "name": "Factory Visit",
+    "title": "Visit Our Jaipur Unit — Book a Factory Visit | TajAttire",
+    "description": "Visit TajAttire's Jaipur production unit by appointment, Monday to Saturday. See the range, the floor and the quality checks in person. Free for buyers.",
+    "source": [
+      "src/pages/FactoryVisit.tsx"
     ]
   },
   {

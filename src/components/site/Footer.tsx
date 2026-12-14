@@ -96,7 +96,10 @@ export function Footer() {
               Company
             </h2>
             <ul className="space-y-2.5">
+              {link("/about", "About us")}
+              {link("/wholesale", "Wholesale terms")}
               {link("/craft", "Our craft")}
+              {link("/factory-visit", "Factory visit")}
               {link("/reviews", "Reviews")}
               {link("/faq", "FAQ")}
               {link("/contact", "Contact")}
@@ -136,8 +139,9 @@ export function Footer() {
                   <IconMail size={15} /> {EMAIL}
                 </a>
               </li>
-              <li className="text-cloud/50">{CITY}</li>
-              <li className="text-cloud/50">Mon–Sat · replies within 2 business hours</li>
+              <li className="text-cloud/60">{CITY}</li>
+              <li className="text-cloud/60">Visits: Mon–Sat, by appointment</li>
+              <li className="text-cloud/60">Replies within 2 business hours</li>
             </ul>
           </div>
         </div>

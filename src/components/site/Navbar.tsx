@@ -11,17 +11,20 @@ import { IconWhatsApp, IconPhone, IconMail, IconClose, IconArrow } from "./icons
 
 const DESKTOP_LINKS = [
   { label: "Catalogue", href: "/catalogue" },
+  { label: "Wholesale", href: "/wholesale" },
   { label: "Custom Orders", href: "/custom-orders" },
   { label: "Our Craft", href: "/craft" },
-  { label: "Reviews", href: "/reviews" },
+  { label: "About", href: "/about" },
   { label: "FAQ", href: "/faq" },
 ];
 
 const TILES = [
   { label: "Catalogue", href: "/catalogue", wide: true },
   { label: "Home", href: "/" },
+  { label: "Wholesale", href: "/wholesale" },
   { label: "Custom Orders", href: "/custom-orders" },
   { label: "Our Craft", href: "/craft" },
+  { label: "About", href: "/about" },
   { label: "Reviews", href: "/reviews" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact", accent: true },
